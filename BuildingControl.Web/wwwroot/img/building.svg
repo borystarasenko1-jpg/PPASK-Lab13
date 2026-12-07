@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="450" fill="#f4f7fa"/>
+
+  <!-- Будівля -->
+  <polygon points="10,70 450,14 890,70" fill="#d9e2ec" stroke="#5a6b7d" stroke-width="3"/>
+  <rect x="20" y="70" width="860" height="350" fill="#ffffff" stroke="#5a6b7d" stroke-width="4"/>
+  <line x1="0" y1="420" x2="900" y2="420" stroke="#5a6b7d" stroke-width="6"/>
+  <text x="450" y="58" text-anchor="middle" font-size="15" font-weight="600" fill="#33475b">Приміщення будівлі №1</text>
+
+  <!-- Вікно -->
+  <rect x="300" y="300" width="110" height="90" fill="#dff1fb" stroke="#5a6b7d" stroke-width="2"/>
+  <line x1="355" y1="300" x2="355" y2="390" stroke="#5a6b7d" stroke-width="2"/>
+  <line x1="300" y1="345" x2="410" y2="345" stroke="#5a6b7d" stroke-width="2"/>
+
+  <!-- Освітлення EL-1 -->
+  <line x1="590" y1="72" x2="590" y2="88" stroke="#5a6b7d" stroke-width="2"/>
+  <path d="M570,88 L610,88 L600,104 L580,104 Z" fill="#ffe08a" stroke="#8a6d00" stroke-width="2"/>
+  <text x="620" y="98" font-size="12" fill="#33475b">Освітлення EL-1</text>
+
+  <!-- Опалення H-1 (радіатор) -->
+  <g stroke="#8b2c2c" stroke-width="2" fill="#f3c1b5">
+    <rect x="60" y="330" width="22" height="60" rx="4"/>
+    <rect x="86" y="330" width="22" height="60" rx="4"/>
+    <rect x="112" y="330" width="22" height="60" rx="4"/>
+    <rect x="138" y="330" width="22" height="60" rx="4"/>
+    <rect x="164" y="330" width="22" height="60" rx="4"/>
+    <rect x="190" y="330" width="22" height="60" rx="4"/>
+  </g>
+  <line x1="40" y1="398" x2="232" y2="398" stroke="#8b2c2c" stroke-width="4"/>
+  <text x="136" y="322" text-anchor="middle" font-size="12" fill="#33475b">Опалення H-1</text>
+
+  <!-- Вентиляція M-1 -->
+  <rect x="800" y="290" width="80" height="80" fill="#e6eef5" stroke="#5a6b7d" stroke-width="2"/>
+  <circle cx="840" cy="330" r="30" fill="#ffffff" stroke="#2f5f8a" stroke-width="3"/>
+  <g fill="#2f5f8a">
+    <path d="M840,330 C835,312 845,304 852,308 Z"/>
+    <path d="M840,330 C858,325 866,335 862,342 Z"/>
+    <path d="M840,330 C845,348 835,356 828,352 Z"/>
+    <path d="M840,330 C822,335 814,325 818,318 Z"/>
+  </g>
+  <circle cx="840" cy="330" r="4" fill="#2f5f8a"/>
+  <text x="790" y="388" text-anchor="end" font-size="12" fill="#33475b">Вентиляція M-1</text>
+
+  <!-- Датчики (символи КВП) -->
+  <g font-size="12" font-weight="700" text-anchor="middle" fill="#2b6cb0">
+    <line x1="140" y1="205" x2="140" y2="242" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="140" cy="262" r="20" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+    <text x="140" y="266">TE</text>
+
+    <line x1="450" y1="205" x2="450" y2="242" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="450" cy="262" r="20" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+    <text x="450" y="266">ME</text>
+
+    <line x1="760" y1="205" x2="760" y2="242" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="760" cy="262" r="20" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+    <text x="760" y="266">MS</text>
+  </g>
+</svg>
